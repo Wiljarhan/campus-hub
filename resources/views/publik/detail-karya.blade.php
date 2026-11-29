@@ -105,6 +105,8 @@
 
                 </div>
 
+                @include('eksternal._aksi', ['karya' => $karya])
+
                 <!-- Lampiran -->
                 <div class="bg-white border border-gray-200 rounded-lg p-5 mt-6">
 
